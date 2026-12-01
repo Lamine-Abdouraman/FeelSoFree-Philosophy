@@ -252,6 +252,14 @@ export default function MentorScreen() {
             placeholder="Schreib deinem Mentor …"
             placeholderTextColor={theme.textSecondary}
             multiline
+            // Web: Enter sendet, Shift+Enter macht eine neue Zeile.
+            onKeyPress={(e) => {
+              const ev = e.nativeEvent as { key: string; shiftKey?: boolean };
+              if (Platform.OS === 'web' && ev.key === 'Enter' && !ev.shiftKey) {
+                e.preventDefault();
+                if (input.trim()) send();
+              }
+            }}
             accessibilityLabel="Nachricht an deinen Mentor"
             style={[styles.input, { color: theme.text, backgroundColor: theme.backgroundElement, borderColor: theme.border }]}
           />
