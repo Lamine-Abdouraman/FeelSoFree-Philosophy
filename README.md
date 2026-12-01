@@ -5,6 +5,13 @@ Stoa, Antikes Griechenland, Östliche Weisheit, Renaissance & Aufklärung, 19. u
 
 ➡️ **[Live-Demo im Browser öffnen](https://lamine-abdouraman.github.io/FeelSoFree-Philosophy/)** – die Web-Version wird bei jedem Push automatisch neu gebaut (GitHub Actions → GitHub Pages).
 
+<p align="center">
+  <img src="docs/screenshots/heute.png" width="200" alt="Heute: Zitat des Tages auf der Pergamentrolle">
+  <img src="docs/screenshots/mentor.png" width="200" alt="Mentor-Chat">
+  <img src="docs/screenshots/philosophen.png" width="200" alt="Philosophen und Denkschulen auswählen">
+  <img src="docs/screenshots/profil.png" width="200" alt="Profil mit Avatar, Akzentfarbe und Dunkelmodus">
+</p>
+
 ## Funktionen
 
 - **Heute** – Zitat des Tages auf einer Pergamentrolle, die sich animiert entrollt; die Tage wechseln reihum durch die Denkschulen.
