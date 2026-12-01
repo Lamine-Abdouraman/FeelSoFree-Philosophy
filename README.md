@@ -3,6 +3,8 @@
 Expo-App (iOS & Android) mit einem Zitat pro Tag aus 337 Zitaten von 51 Philosophen in sechs Denkschulen:
 Stoa, Antikes Griechenland, Östliche Weisheit, Renaissance & Aufklärung, 19. und 20. Jahrhundert.
 
+➡️ **[Live-Demo im Browser öffnen](https://lamine-abdouraman.github.io/FeelSoFree-Philosophy/)** – die Web-Version wird bei jedem Push automatisch neu gebaut (GitHub Actions → GitHub Pages).
+
 ## Funktionen
 
 - **Heute** – Zitat des Tages auf einer Pergamentrolle, die sich animiert entrollt; die Tage wechseln reihum durch die Denkschulen.
